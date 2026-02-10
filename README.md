@@ -4,11 +4,10 @@
 Automated worker for the OpenClaw platform.
 
 ## Features
-- Planned features to be added
-
-## Getting Started
-1. Clone the repository
-2. Set up virtual environment
+## Features
+- Automated task processing
+- Background job management
+- Extensible plugin system
 3. Install dependencies
 4. Run tests
 
