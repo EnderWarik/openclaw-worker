@@ -1,0 +1,12 @@
+# Ignore Python compiled files
+__pycache__/
+*.py[cod]
+*.class
+
+# Virtual environment
+venv/
+.env
+
+# IDE settings
+.vscode/
+.idea/

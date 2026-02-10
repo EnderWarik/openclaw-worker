@@ -1,0 +1,15 @@
+[tool.poetry]
+name = 'openclaw-worker'
+version = '0.1.0'
+description = 'Automated worker for OpenClaw platform'
+authors = ['EnderWarik <your-email@example.com>']
+
+[tool.poetry.dependencies]
+python = '^3.12'
+
+[tool.poetry.group.dev.dependencies]
+pytest = '^7.4.0'
+
+[build-system]
+requires = ['poetry-core']
+build-backend = 'poetry.core.masonry.api']
